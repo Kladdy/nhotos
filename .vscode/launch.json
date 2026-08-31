@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:nhotos}",
+            "name": "Debug nhotos",
+            "target": "nhotos",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug nhotos"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:nhotos}",
+            "name": "Release nhotos",
+            "target": "nhotos",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release nhotos"
+        }
+    ]
+}
